@@ -1,21 +1,7 @@
-# MIPAL
+# 多模态智能与具身应用课题组 · MIPAL
 
-**Multimodal Intelligence & Physical Application Lab (MIPAL)** is a research lab within the
-[Spatial Intelligence Group (SIG)](https://sig.tongji.edu.cn/) at Tongji University, led by
-Dr. Xun Jiang. Our research spans multimodal learning, spatial intelligence (particularly from
-an egocentric view), and VLM/LLM reasoning, with a strong interest in embodied multimodal
-spatial perception and navigation.
+[访问课题组官网](https://sig-mipal.github.io/homepage/) · [产品与应用](https://sig-mipal.github.io/homepage/demos/) · [团队成员](https://sig-mipal.github.io/homepage/people/)
 
-## Website
+课题组由蒋寻博士负责，隶属于同济大学多模态空间智能实验室（SIG）。我们关注多模态学习、第一视角与空间智能、视觉语言模型推理和具身感知与导航。
 
-This repository hosts the source of the lab's static website. The live site is served by
-GitHub Pages:
-
-### **https://sig-mipal.github.io/homepage/**
-
-Visit the link above to browse our people, publications, news, and resources.
-
-## Contact
-
-- Lab lead: Dr. Xun Jiang - xun_jiang@tongji.edu.cn
-- [Spatial Intelligence Group (SIG), Tongji University](https://sig.tongji.edu.cn/)
+本仓库用于 GitHub Pages 的静态发布。成员可通过[资料填写表](https://sig-mipal.github.io/homepage/join/)生成 ZIP 交给负责人，或按[协作说明](CONTRIBUTING.md)提交个人资料更新。

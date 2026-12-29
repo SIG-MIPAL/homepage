@@ -1,1008 +1,536 @@
 {
-  "meta": {
-    "title": "MIPAL--Multimodal Intelligence & Physical Application Lab",
-    "description": "MIPAL is a research lab at Tongji University's Spatial Intelligence Group, focused on multimodal learning, spatial intelligence, and embodied perception.",
-    "keywords": "MIPAL, Multimodal Intelligence, Spatial Intelligence, Tongji University, Egocentric Vision, VLM, LLM, Embodied Perception",
-    "favicon": "images/fdj8t-hzjcv-001-hied2.png",
-    "last_updated": "Jul., 2026"
-  },
-  "home": {
-    "lab_name": "MIPAL",
-    "full_name": "Multimodal Intelligence & Physical Application Lab",
-    "affiliation": "Spatial Intelligence Group (SIG), Tongji University",
-    "hero_image": "",
-    "intro": [
-      "MIPAL (Multimodal Intelligence &amp; Physical Application Lab) is a research group within the <a href=\"https://sig.tongji.edu.cn/\">Spatial Intelligence Group (SIG)</a> at Tongji University, led by Dr. Xun Jiang. Our team is also working closely with <a href=\"https://www.kaolayouran.cn/\">Koala URAN Ltd.</a> towards real-world applications in spatial intelligence. ",
-      "Our research spans multimodal learning, spatial intelligence (particularly from an egocentric view), and VLM/LLM reasoning enhancement. We are also highly interested in embodied multimodal spatial perception and navigation.",
-      "<span style=\"color: red;\">We are currently recruiting Master's and Doctoral students for enrollment in 2027. If you are a diligent student who enjoys multimodal research and practical robotic applications, you are highly welcome to join MIPAL and grow together with us! </span>"
-    ],
-    "highlights": [
-      "Multimodal Learning",
-      "Egocentric / Spatial Intelligence",
-      "VLM/LLM Reasoning",
-      "Embodied Perception & Navigation"
-    ],
-    "cta_links": [
-      {
-        "label": "Join Us",
-        "url": "mailto:xun_jiang@tongji.edu.cn"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/SIG-MIPAL"
-      }
-    ],
-    "logo_opacity": "17",
+  "schemaVersion": 3,
+  "site": {
+    "name": "多模态智能与具身应用课题组",
+    "brand": "MIPAL",
+    "english": "Multimodal Intelligence & Physical Application Lab",
+    "affiliation": "同济大学多模态空间智能实验室（SIG）",
     "logo": "images/MIPAL.png",
-    "logo_position": "center",
-    "logo_size": "410",
-    "logo_shape": "rounded",
-    "logo_x": 50,
-    "logo_y": 25
+    "hero": "images/embodied-campus.png",
+    "accent": "#0064dc",
+    "summary": "面向具身智能应用，研究如何让智能体融合视觉、声音与语言，在真实环境中理解空间、推理任务并采取行动。",
+    "about": "<p>多模态智能与具身应用课题组（MIPAL）隶属于同济大学<a href=\"https://sig.tongji.edu.cn/\">多模态空间智能实验室（SIG）</a>。我们研究人和智能体如何从第一视角理解环境，尤其关注视觉、声音与语言在空间感知和行动决策中的作用。</p><p>机器人怎样记住走过的路线？可穿戴设备如何判断使用者正在完成哪一步操作？围绕这些问题，我们研究空间记忆、目标定位和任务推理，并与<a href=\"https://www.kaolayouran.cn/\">考拉悠然科技有限公司</a>合作，在四足机器人和 AI／XR 设备上验证算法。</p>",
+    "email": "xun_jiang@tongji.edu.cn",
+    "location": "中国 · 上海　同济大学",
+    "github": "https://github.com/SIG-MIPAL",
+    "partner": "考拉悠然科技有限公司",
+    "partnerUrl": "https://www.kaolayouran.cn/",
+    "notice": "2027 年度推免及博士研究生已招满",
+    "open": false,
+    "footer": "同济大学 · 多模态空间智能实验室",
+    "showPapers": false
   },
-  "sections": [
+  "nav": [
+    {
+      "id": "home",
+      "title": "首页",
+      "visible": true
+    },
+    {
+      "id": "topics",
+      "title": "研究方向",
+      "visible": true
+    },
+    {
+      "id": "members",
+      "title": "团队成员",
+      "visible": true
+    },
+    {
+      "id": "demos",
+      "title": "研究演示",
+      "visible": true
+    },
     {
       "id": "news",
-      "title": "News",
-      "enabled": true
+      "title": "新闻动态",
+      "visible": true
     },
     {
-      "id": "people",
-      "title": "People",
-      "enabled": true
+      "id": "results",
+      "title": "科研成果",
+      "visible": true
     },
     {
-      "id": "achievements",
-      "title": "Applications",
-      "enabled": true
-    },
-    {
-      "id": "publications",
-      "title": "Publications",
-      "enabled": true
-    },
-    {
-      "id": "resources",
-      "title": "Resources",
-      "enabled": false
-    },
-    {
-      "id": "recruitment",
-      "title": "Recruitment",
-      "enabled": true
-    },
-    {
-      "id": "gallery",
-      "title": "Gallery",
-      "enabled": false
+      "id": "jobs",
+      "title": "加入我们",
+      "visible": true
     },
     {
       "id": "contact",
-      "title": "Contact",
-      "enabled": true
+      "title": "联系我们",
+      "visible": true
     }
   ],
-  "news": {
-    "groups": [
-      {
-        "key": "main",
-        "label": "News"
-      }
-    ],
-    "items": {
-      "main": [
-        {
-          "date": "2026/07",
-          "text": "Two papers about egocentric error detection and point-cloud representation were accepted by ACM MM 2026! 🎉🎉 "
-        },
-        {
-          "date": "2026/07",
-          "text": "One paper about egocentric online action segmentation was accepted by TIP! 🎉🎉 "
-        },
-        {
-          "date": "2026/03",
-          "text": "Five papers about multimodal learning, egocentric vision, and acoustic UAV localization accepted by ICME 2026! 🎉🎉 Congratulations to all my co-authors!"
-        },
-        {
-          "date": "2026/02",
-          "text": "Two papers about multimodal learning and multimodal acoustic field synthesis accepted by CVPR and CVPR Findings 2026!"
-        },
-        {
-          "date": "2026/01",
-          "text": "Our work on audio and acoustic signal processing was accepted by ICASSP 2026! 🎉🎉 Congratulations to my collaborator Qichen!"
-        },
-        {
-          "date": "2026/01",
-          "text": "Our work on generalizable egocentric task verification was accepted by IEEE TPAMI!"
-        },
-        {
-          "date": "2025/12",
-          "text": "Our work on egocentric online action segmentation was accepted by IEEE TMM!"
-        },
-        {
-          "date": "2025/11",
-          "text": "Two papers about multimodal learning and egocentric video understanding accepted by AAAI 2026! 🎉🎉 Congratulations to Disen and Chong!"
-        }
-      ]
+  "home": [
+    {
+      "id": "members",
+      "type": "members",
+      "title": "关于课题组",
+      "limit": 1,
+      "lead": "xun-jiang"
+    },
+    {
+      "id": "demos",
+      "type": "demos",
+      "title": "成果演示",
+      "limit": 3,
+      "visible": true
+    },
+    {
+      "id": "topics",
+      "type": "topics",
+      "title": "研究方向",
+      "limit": 4
+    },
+    {
+      "id": "team",
+      "type": "team",
+      "title": "团队概况",
+      "visible": true
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "title": "最新动态",
+      "limit": 3
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "合作交流",
+      "limit": 1
     }
-  },
-  "people": {
-    "groups": [
-      {
-        "key": "faculty",
-        "label": "Faculty & Guest Faculty"
-      },
-      {
-        "key": "phd",
-        "label": "PhD Students"
-      },
-      {
-        "key": "master",
-        "label": "Master’s Students"
-      },
-      {
-        "key": "visiting",
-        "label": "Visiting Members"
-      }
-    ],
-    "items": {
-      "faculty": [
-        {
-          "name": "Xun Jiang",
-          "role": "Tongji University",
-          "photo": "images/xun_jiang.png",
-          "homepage": "",
-          "scholar": "https://scholar.google.com/citations?user=oAjQIUEAAAAJ",
-          "github": "https://github.com/XunCHN/",
-          "email": "xun_jiang@tongji.edu.cn",
-          "page": "xun-jiang"
-        },
-        {
-          "name": "Jingran Zhang",
-          "role": "Koala URAN Ltd. ",
-          "photo": "images/jrzhang-2.jpg",
-          "homepage": "https://zhang-jr.github.io/",
-          "scholar": "",
-          "github": "https://github.com/zhang-jr",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Lei Wang",
-          "role": "Tongyi Lab",
-          "photo": "images/people-lei-wang.jpg",
-          "homepage": "https://demoleiwang.github.io/HomePage",
-          "scholar": "https://scholar.google.com/citations?user=VidA02oAAAAJ&hl=zh-CN",
-          "github": "https://github.com/demoleiwang",
-          "email": "",
-          "note": "",
-          "page": ""
-        }
+  ],
+  "demos": [
+    {
+      "id": "quadruped",
+      "title": "四足机器人",
+      "cover": "images/demo-1.jpg",
+      "body": "基于四足机器人平台，我们开展导航、多模态空间记忆与目标定位算法研究，并进行工程实现，重点解决巡检、配送和导览等场景中的实际应用问题。",
+      "url": "",
+      "status": "研发中",
+      "featured": true,
+      "topics": [
+        "embodied",
+        "spatial"
       ],
-      "phd": [
-        {
-          "name": "Qin Li",
-          "role": "Ph.D Student (2026-)",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Chen Wu",
-          "role": "Ph.D Student (2026-)",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        }
+      "scene": "巡检、配送与导览",
+      "blocks": [],
+      "video": "images/demo-1.mp4"
+    },
+    {
+      "id": "wearables",
+      "title": "AI／XR 可穿戴设备",
+      "cover": "images/demo-2.jpg",
+      "body": "我们围绕第一视角视觉开展内容分析、交互生成及第一视角多模态大模型流式记忆等研究，持续探索 AI 眼镜、XR 设备等可穿戴智能设备的应用场景，赋予它们更主动的智能能力。",
+      "url": "",
+      "status": "研发中",
+      "featured": true,
+      "topics": [
+        "multimodal",
+        "spatial"
       ],
-      "master": [
-        {
-          "name": "Chong Liu",
-          "role": "Master’s Student (2024-)",
-          "photo": "images/people-chong-liu.jpg",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": "chong-liu"
-        },
-        {
-          "name": "Shuangle Li",
-          "role": "Master’s Student (2024-)",
-          "photo": "images/people-shuangle-li.jpg",
-          "homepage": "https://setsaile.github.io",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Pengqi Chen",
-          "role": "Master’s Student (2024-)",
-          "photo": "images/people-pengqi-chen-2.jpg",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": "pengqi-chen"
-        },
-        {
-          "name": "Kaiyuan Deng",
-          "role": "Master’s Student (2024-)",
-          "photo": "images/people-kaiyuan-deng-2.jpg",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": "kaiyuan-deng"
-        },
-        {
-          "name": "Yufan Gu",
-          "role": "Master’s Student (2025-)",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Ziheng Zhang",
-          "role": "Master’s Student (2026-)",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Le Bo",
-          "role": "Master’s Student (2026-)",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Siyuan Zeng",
-          "role": "Master’s Student (2026-)",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Jiankang Zhao",
-          "role": "Master’s Student (2026-)",
-          "photo": "images/jiankang-zhao.jpg",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": "jiankang-zhao"
-        }
+      "scene": "第一视角交互与场景理解",
+      "blocks": [],
+      "video": "images/demo-2.mp4"
+    },
+    {
+      "id": "agent",
+      "title": "具身智能体",
+      "cover": "images/demo-3.jpg",
+      "body": "我们致力于开发软硬件一体化的具身智能体，将数字空间中的智能体带入现实世界。通过构建融入空间知识的智能体推理框架，并结合先进的具身能力模型，我们正在开发通用的“具身大脑”，赋能多种机器人平台。",
+      "url": "",
+      "status": "研发中",
+      "featured": true,
+      "topics": [
+        "reasoning",
+        "embodied"
       ],
-      "visiting": [
-        {
-          "name": "Qichen Tan",
-          "role": "Visiting Scholar",
-          "photo": "images/people-qichen-tan-2.jpg",
-          "homepage": "https://tylertam98.github.io/",
-          "scholar": "https://scholar.google.com/citations?user=Doo7G5UAAAAJ&hl=zh-CN",
-          "github": "",
-          "email": "qctan@suda.edu.cn",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Shenshen Li",
-          "role": "Visiting Ph.D Student",
-          "photo": "",
-          "homepage": "https://scholar.google.com/citations?user=fl0A9-gAAAAJ&hl=zh-CN",
-          "scholar": "https://scholar.google.com/citations?user=fl0A9-gAAAAJ&hl=zh-CN",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Chen He",
-          "role": "Visiting Ph.D Student",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Simiao Wang",
-          "role": "Undergraduate",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Zeyang Liu",
-          "role": "Undergraduate",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        },
-        {
-          "name": "Kaiwen Tan",
-          "role": "Undergraduate",
-          "photo": "",
-          "homepage": "",
-          "scholar": "",
-          "github": "",
-          "email": "",
-          "note": "",
-          "page": ""
-        }
-      ]
+      "scene": "多平台机器人任务推理",
+      "blocks": [],
+      "video": "images/demo-3.mp4"
     }
-  },
-  "publications": {
-    "groups": [
-      {
-        "key": "journals",
-        "label": "Selected Journal Papers"
-      },
-      {
-        "key": "conferences",
-        "label": "Selected Conference Papers"
-      }
-    ],
-    "items": {
-      "journals": [
-        {
-          "id": "pcml",
-          "title": "Egocentric Online Action Segmentation via Parametric Context Memory Learning",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Chong Liu"
-            },
-            {
-              "name": "Zheng Wang"
-            },
-            {
-              "name": "Jingkuan Song"
-            },
-            {
-              "name": "Zhe Sun"
-            },
-            {
-              "name": "Andrzej Cichocki"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "IEEE Transactions on Image Processing",
-          "venue_short": "TIP 2026",
-          "thumb": "images/e7171301-644a-42a9-850e-d2dc947b45ff.png",
-          "preview": "images/e7171301-644a-42a9-850e-d2dc947b45ff.png",
-          "paper_link": "",
-          "code_link": "https://github.com/XunCHN/PCML",
-          "keywords": "Egocentric Vision; Temporal Action Segmentation; Parametric Memory"
-        },
-        {
-          "id": "getv",
-          "title": "Generalizable Egocentric Task Verification Via Cross-Modal Hybrid Hypergraph Matching",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Zheng Wang"
-            },
-            {
-              "name": "Jingkuan Song"
-            },
-            {
-              "name": "Fumin Shen"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-          "venue_short": "TPAMI 2026",
-          "thumb": "images/getv_thumb.png",
-          "preview": "images/getv.png",
-          "paper_link": "https://ieeexplore.ieee.org/document/11358795",
-          "code_link": "https://xunchn.github.io/EgoCross/",
-          "keywords": "Egocentric Vision, Cross-modal Task Verification, Hypergraph Learning"
-        },
-        {
-          "id": "etc",
-          "title": "Egocentric Online Action Segmentation via Evidential Temporal Contextualization",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Zhangye Han"
-            },
-            {
-              "name": "Zheng Wang"
-            },
-            {
-              "name": "Jingkuan Song"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "IEEE Transactions on Multimedia",
-          "venue_short": "TMM 2026",
-          "thumb": "images/tea.gif",
-          "preview": "images/419c95d5-5a42-4abb-86a5-8eb6c949b8f9.png",
-          "paper_link": "https://ieeexplore.ieee.org/document/11489507/",
-          "code_link": "https://github.com/XunCHN/ETC",
-          "keywords": "Egocentric Vision; Temporal Action Segmentation; Streaming Video Understanding"
-        },
-        {
-          "id": "art",
-          "title": "Zero-Shot Video Moment Retrieval with Angular Reconstructive Text Embeddings",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Zailei Zhou"
-            },
-            {
-              "name": "Yang Yang"
-            },
-            {
-              "name": "Fumin Shen"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "IEEE Transactions on Multimedia",
-          "venue_short": "TMM 2024",
-          "thumb": "images/art.png",
-          "preview": "images/art.png",
-          "paper_link": "https://ieeexplore.ieee.org/abstract/document/10605104",
-          "code_link": "https://github.com/CFM-MSG/Code_ART",
-          "keywords": "Video Content Understanding; Weakly-Supervised Learning; CLIP"
-        },
-        {
-          "id": "sdn",
-          "title": "SDN: Semantic Decoupling Network for Temporal Language Grounding",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Jingran Zhang"
-            },
-            {
-              "name": "Fumin Shen"
-            },
-            {
-              "name": "Zuo Cao"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "IEEE Transactions on Neural Networks and Learning Systems",
-          "venue_short": "TNNLS 2022",
-          "thumb": "images/sdn.png",
-          "preview": "images/sdn.png",
-          "paper_link": "https://ieeexplore.ieee.org/abstract/document/9925990",
-          "code_link": "https://github.com/CFM-MSG/Code_SDN",
-          "keywords": "Video Content Understanding; Vision-Language; Multimodal Learning"
-        }
+  ],
+  "topics": [
+    {
+      "id": "multimodal",
+      "title": "多模态学习",
+      "body": "融合视觉、声音、语言与传感器信号，研究不同模态的信息如何互补，以及数据质量变化时如何保持可靠感知。",
+      "paperLimit": 10
+    },
+    {
+      "id": "spatial",
+      "title": "第一视角／空间智能",
+      "body": "从佩戴者或机器人自身视角理解动作、物体与空间关系，研究连续场景中的记忆和任务验证。",
+      "paperLimit": 10
+    },
+    {
+      "id": "reasoning",
+      "title": "VLM／LLM 推理",
+      "body": "结合视觉线索和语言指令，研究多模态大模型如何分析任务、推理步骤与识别错误。",
+      "paperLimit": 10
+    },
+    {
+      "id": "embodied",
+      "title": "具身感知与导航",
+      "body": "将环境感知和空间记忆用于机器人定位、导航与操作，面向巡检、配送和导览等任务。",
+      "paperLimit": 10
+    }
+  ],
+  "members": [
+    "xun-jiang",
+    "jingran-zhang",
+    "lei-wang",
+    "qin-li",
+    "chen-wu",
+    "chong-liu",
+    "shuangle-li",
+    "pengqi-chen",
+    "kaiyuan-deng",
+    "yufan-gu",
+    "ziheng-zhang",
+    "le-bo",
+    "siyuan-zeng",
+    "jiankang-zhao",
+    "qichen-tan",
+    "shenshen-li",
+    "chen-he",
+    "simiao-wang",
+    "zeyang-liu",
+    "member-20",
+    "member-21"
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "date": "2026/12",
+      "title": "六篇关于多模态大模型推理、三维视觉和多模态学习的论文被 ICLR 2027 接收",
+      "category": "学术动态"
+    },
+    {
+      "id": "news-2",
+      "date": "2026/07",
+      "title": "第一视角错误检测与点云表示两项研究被 ACM MM 2026 接收",
+      "category": "学术动态"
+    },
+    {
+      "id": "news-3",
+      "date": "2026/07",
+      "title": "第一视角在线动作分割研究被 TIP 接收",
+      "category": "学术动态"
+    },
+    {
+      "id": "news-4",
+      "date": "2026/03",
+      "title": "五篇关于多模态学习、第一视角视觉和无人机定位的论文被 ICME 2026 接收",
+      "category": "学术动态"
+    },
+    {
+      "id": "news-5",
+      "date": "2026/02",
+      "title": "多模态学习与多模态声场合成两项研究被 CVPR 和 CVPR Findings 2026 接收",
+      "category": "学术动态"
+    },
+    {
+      "id": "news-6",
+      "date": "2026/01",
+      "title": "音频与声学信号处理研究被 ICASSP 2026 接收",
+      "category": "学术动态",
+      "body": "<p>课题组在音频与声学信号处理方向的研究被 ICASSP 2026 接收。祝贺合作伙伴谭琪琛！</p>"
+    },
+    {
+      "id": "news-7",
+      "date": "2026/01",
+      "title": "可泛化的第一视角任务验证研究被 IEEE TPAMI 接收",
+      "category": "学术动态"
+    },
+    {
+      "id": "news-8",
+      "date": "2025/12",
+      "title": "第一视角动作分割研究被 IEEE TMM 接收",
+      "category": "学术动态"
+    }
+  ],
+  "papers": [
+    {
+      "id": "pcml",
+      "title": "Egocentric Online Action Segmentation via Parametric Context Memory Learning",
+      "authors": "Xun Jiang, Xing Xu, Chong Liu, Zheng Wang, Jingkuan Song, Zhe Sun, Andrzej Cichocki, Heng Tao Shen",
+      "venue": "IEEE Transactions on Image Processing",
+      "short": "TIP 2026",
+      "year": "2026",
+      "keywords": "Egocentric Vision; Temporal Action Segmentation; Parametric Memory",
+      "url": "",
+      "code": "https://github.com/XunCHN/PCML",
+      "cover": "images/e7171301-644a-42a9-850e-d2dc947b45ff.png",
+      "preview": "images/e7171301-644a-42a9-850e-d2dc947b45ff.png",
+      "members": [
+        "chong-liu"
       ],
-      "conferences": [
-        {
-          "id": "cpsc",
-          "title": "Multimodal Learning on Low-Quality Data with Conformal Predictive Self-Calibration",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Yufan Gu"
-            },
-            {
-              "name": "Disen Hu"
-            },
-            {
-              "name": "Yuqing Hou"
-            },
-            {
-              "name": "Yazhou Yao"
-            },
-            {
-              "name": "Fumin Shen"
-            },
-            {
-              "name": "Heng Tao Shen"
-            },
-            {
-              "name": "Xing Xu"
-            }
-          ],
-          "venue_full": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-          "venue_short": "CVPR 2026",
-          "thumb": "images/cpsc_thumb.png",
-          "preview": "images/cpsc.png",
-          "paper_link": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Multimodal_Learning_on_Low-Quality_Data_with_Conformal_Predictive_Self-Calibration_CVPR_2026_paper.html",
-          "code_link": "https://github.com/XunCHN/CPSC",
-          "keywords": "Multimodal Learning, Low-quality Multimodal Data, Conformal Prediction"
-        },
-        {
-          "id": "hovq",
-          "title": "Hyper-Opinion Vagueness Quantification for Robust Multimodal Learning",
-          "authors": [
-            {
-              "name": "Disen Hu"
-            },
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Xiaofeng Cao"
-            },
-            {
-              "name": "Zheng Wang"
-            },
-            {
-              "name": "Jingkuan Song"
-            },
-            {
-              "name": "Heng Tao Shen"
-            },
-            {
-              "name": "Xing Xu"
-            }
-          ],
-          "venue_full": "AAAI Conference on Artificial Intelligence",
-          "venue_short": "AAAI 2026",
-          "thumb": "images/hovq_thumb.png",
-          "preview": "images/hovq.png",
-          "paper_link": "https://dl.acm.org/doi/abs/10.1145/3746027.3755139",
-          "code_link": "https://github.com/ConstantineWayne/HOVQ",
-          "keywords": "Multimodal Learning, Robust Multimodal Learning, Hyper-Opinion Vagueness"
-        },
-        {
-          "id": "ggdm",
-          "title": "Geometric Gradient Divergence Modulation for Imbalanced Multimodal Learning",
-          "authors": [
-            {
-              "name": "Disen Hu"
-            },
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Zhe Sun"
-            },
-            {
-              "name": "Hao Yang"
-            },
-            {
-              "name": "Chong Peng"
-            },
-            {
-              "name": "Peng Yan"
-            },
-            {
-              "name": "Heng Tao Shen"
-            },
-            {
-              "name": "Xing Xu"
-            }
-          ],
-          "venue_full": "ACM International Conference on Multimedia",
-          "venue_short": "ACM MM 2025",
-          "thumb": "images/ggdm_thumb.png",
-          "preview": "images/ggdm.png",
-          "paper_link": "https://dl.acm.org/doi/abs/10.1145/3746027.3755139",
-          "code_link": "https://github.com/ConstantineWayne/GGDM",
-          "keywords": "Multimodal Learning, Imbalanced Multimodal Learning, Hyperspace Polyhedron"
-        },
-        {
-          "id": "phgc",
-          "title": "Procedural Heterogeneous Graph Completion for Natural Language Task Verification in Egocentric Videos",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Zhiyi Huang"
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Jingkuan Song"
-            },
-            {
-              "name": "Fumin Shen"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-          "venue_short": "CVPR 2025",
-          "thumb": "images/CSV-NL-Correct.gif",
-          "preview": "images/phgc_2.png",
-          "paper_link": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_PHGC_Procedural_Heterogeneous_Graph_Completion_for_Natural_Language_Task_Verification_CVPR_2025_paper.html",
-          "code_link": "https://github.com/XunCHN/PHGC",
-          "keywords": "Natural Language-based Egocentric Task Verification; Heterogeneous Graph Completion; Multimodal Learning; Procedural Task Understanding"
-        },
-        {
-          "id": "caem",
-          "title": "Counterfactually Augmented Event Matching for De-biased Temporal Sentence Grounding",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Zhuoyuan Wei"
-            },
-            {
-              "name": "Shenshen Li"
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Jingkuan Song"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "ACM International Conference on Multimedia",
-          "venue_short": "ACM MM 2024",
-          "thumb": "images/caem_thumb.png",
-          "preview": "images/caem.jpg",
-          "paper_link": "https://openreview.net/pdf?id=NVzON5t3iz",
-          "code_link": "https://github.com/CFM-MSG/CAEM_Code",
-          "keywords": "Video Content Understanding, De-biased Video Grounding; Counterfactual Reasoning; Multimodal Learning"
-        },
-        {
-          "id": "eau",
-          "title": "Embracing Unimodal Aleatoric Uncertainty for Robust Multimodal Fusion",
-          "authors": [
-            {
-              "name": "Zixian Gao",
-              "equal": true
-            },
-            {
-              "name": "Xun Jiang",
-              "self": true,
-              "equal": true
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Fumin Shen"
-            },
-            {
-              "name": "Yujie Li"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "IEEE/CVF Computer Vision and Pattern Recognition Conference",
-          "venue_short": "CVPR 2024",
-          "thumb": "images/eau.png",
-          "preview": "images/eau.png",
-          "paper_link": "https://openaccess.thecvf.com/content/CVPR2024/papers/Gao_Embracing_Unimodal_Aleatoric_Uncertainty_for_Robust_Multimodal_Fusion_CVPR_2024_paper.pdf",
-          "code_link": "https://github.com/CFM-MSG/Code_URMF",
-          "keywords": "Multimodal Learning; Model Robustness; Uncertainty in Deep Learning"
-        },
-        {
-          "id": "jsg",
-          "title": "Joint Searching and Grounding: Multi-Granularity Video Content Retrieval",
-          "authors": [
-            {
-              "name": "Zhiguo Chen",
-              "equal": true
-            },
-            {
-              "name": "Xun Jiang",
-              "self": true,
-              "equal": true
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Zuo Cao"
-            },
-            {
-              "name": "Yijun Mo"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "ACM International Conference on Multimedia",
-          "venue_short": "ACM MM 2023",
-          "thumb": "images/jsg.png",
-          "preview": "images/jsg.png",
-          "paper_link": "https://dl.acm.org/doi/abs/10.1145/3581783.3612349",
-          "code_link": "https://github.com/CFM-MSG/Code_JSG",
-          "keywords": "Multimedia Retrieval; Video Content Understanding; Multimodal Learning"
-        },
-        {
-          "id": "cfmr",
-          "title": "Faster Video Moment Retrieval with Point-Level Supervision",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Zailei Zhou"
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Yang Yang"
-            },
-            {
-              "name": "Guoqing Wang"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "ACM International Conference on Multimedia",
-          "venue_short": "ACM MM 2023",
-          "thumb": "images/cfmr.png",
-          "preview": "images/cfmr.png",
-          "paper_link": "https://dl.acm.org/doi/abs/10.1145/3581783.3612394",
-          "code_link": "https://github.com/CFM-MSG/Code_CFMR",
-          "keywords": "Video Content Retrieval; Point-level Supervision; Retrieval Efficiency"
-        },
-        {
-          "id": "dhhn",
-          "title": "DHHN: Dual Hierarchical Hybrid Network for Weakly-Supervised Audio-Visual Video Parsing",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Zhiguo Chen"
-            },
-            {
-              "name": "Jingran Zhang"
-            },
-            {
-              "name": "Jingkuan Song"
-            },
-            {
-              "name": "Fumin Shen"
-            },
-            {
-              "name": "Huimin Lu"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "ACM International Conference on Multimedia",
-          "venue_short": "ACM MM 2022",
-          "thumb": "images/dhhn.png",
-          "preview": "images/dhhn.png",
-          "paper_link": "https://dl.acm.org/doi/abs/10.1145/3503161.3548309",
-          "code_link": "https://github.com/CFM-MSG/Code_DHHN",
-          "keywords": "Video Content Understanding; Action Localization; Audio-Visual Learning"
-        },
-        {
-          "id": "svptr",
-          "title": "Semi-Supervised Video Paragraph Grounding With Contrastive Encoder",
-          "authors": [
-            {
-              "name": "Xun Jiang",
-              "self": true
-            },
-            {
-              "name": "Xing Xu"
-            },
-            {
-              "name": "Jingran Zhang"
-            },
-            {
-              "name": "Fumin Shen"
-            },
-            {
-              "name": "Zuo Cao"
-            },
-            {
-              "name": "Heng Tao Shen"
-            }
-          ],
-          "venue_full": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-          "venue_short": "CVPR 2022",
-          "thumb": "images/svptr.png",
-          "preview": "images/svptr.png",
-          "paper_link": "https://ieeexplore.ieee.org/document/9879558",
-          "code_link": null,
-          "keywords": "Video Content Understanding, Semi-Supervised Learning; Multimodal Learning"
-        }
-      ]
+      "topics": [
+        "spatial"
+      ],
+      "ccf": "CCF-A",
+      "jcr": "JCR-1",
+      "jcrCategory": "Computer Science, Artificial Intelligence"
+    },
+    {
+      "id": "getv",
+      "title": "Generalizable Egocentric Task Verification Via Cross-Modal Hybrid Hypergraph Matching",
+      "authors": "Xun Jiang, Xing Xu, Zheng Wang, Jingkuan Song, Fumin Shen, Heng Tao Shen",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "short": "TPAMI 2026",
+      "year": "2026",
+      "keywords": "Egocentric Vision, Cross-modal Task Verification, Hypergraph Learning",
+      "url": "https://ieeexplore.ieee.org/document/11358795",
+      "code": "https://xunchn.github.io/EgoCross/",
+      "cover": "images/getv_thumb.png",
+      "preview": "images/getv.png",
+      "topics": [
+        "spatial"
+      ],
+      "ccf": "CCF-A",
+      "jcr": "JCR-1",
+      "jcrCategory": "Computer Science, Artificial Intelligence"
+    },
+    {
+      "id": "etc",
+      "title": "Egocentric Online Action Segmentation via Evidential Temporal Contextualization",
+      "authors": "Xun Jiang, Xing Xu, Zhangye Han, Zheng Wang, Jingkuan Song, Heng Tao Shen",
+      "venue": "IEEE Transactions on Multimedia",
+      "short": "TMM 2026",
+      "year": "2026",
+      "keywords": "Egocentric Vision; Temporal Action Segmentation; Streaming Video Understanding",
+      "url": "https://ieeexplore.ieee.org/document/11489507/",
+      "code": "https://github.com/XunCHN/ETC",
+      "cover": "images/tea.gif",
+      "preview": "images/419c95d5-5a42-4abb-86a5-8eb6c949b8f9.png",
+      "topics": [
+        "spatial"
+      ],
+      "ccf": "CCF-A",
+      "jcr": "JCR-1",
+      "jcrCategory": "Computer Science, Software Engineering"
+    },
+    {
+      "id": "art",
+      "title": "Zero-Shot Video Moment Retrieval with Angular Reconstructive Text Embeddings",
+      "authors": "Xun Jiang, Xing Xu, Zailei Zhou, Yang Yang, Fumin Shen, Heng Tao Shen",
+      "venue": "IEEE Transactions on Multimedia",
+      "short": "TMM 2024",
+      "year": "2024",
+      "keywords": "Video Content Understanding; Weakly-Supervised Learning; CLIP",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10605104",
+      "code": "https://github.com/CFM-MSG/Code_ART",
+      "cover": "images/art.png",
+      "preview": "images/art.png",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-A",
+      "jcr": "JCR-1",
+      "jcrCategory": "Computer Science, Software Engineering"
+    },
+    {
+      "id": "sdn",
+      "title": "SDN: Semantic Decoupling Network for Temporal Language Grounding",
+      "authors": "Xun Jiang, Xing Xu, Jingran Zhang, Fumin Shen, Zuo Cao, Heng Tao Shen",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "short": "TNNLS 2022",
+      "year": "2022",
+      "keywords": "Video Content Understanding; Vision-Language; Multimodal Learning",
+      "url": "https://ieeexplore.ieee.org/abstract/document/9925990",
+      "code": "https://github.com/CFM-MSG/Code_SDN",
+      "cover": "images/sdn.png",
+      "preview": "images/sdn.png",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-B",
+      "jcr": "JCR-1",
+      "jcrCategory": "Computer Science, Artificial Intelligence"
+    },
+    {
+      "id": "cpsc",
+      "title": "Multimodal Learning on Low-Quality Data with Conformal Predictive Self-Calibration",
+      "authors": "Xun Jiang, Yufan Gu, Disen Hu, Yuqing Hou, Yazhou Yao, Fumin Shen, Heng Tao Shen, Xing Xu",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "short": "CVPR 2026",
+      "year": "2026",
+      "keywords": "Multimodal Learning, Low-quality Multimodal Data, Conformal Prediction",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Multimodal_Learning_on_Low-Quality_Data_with_Conformal_Predictive_Self-Calibration_CVPR_2026_paper.html",
+      "code": "https://github.com/XunCHN/CPSC",
+      "cover": "images/cpsc_thumb.png",
+      "preview": "images/cpsc.png",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-A"
+    },
+    {
+      "id": "hovq",
+      "title": "Hyper-Opinion Vagueness Quantification for Robust Multimodal Learning",
+      "authors": "Disen Hu, Xun Jiang, Xiaofeng Cao, Zheng Wang, Jingkuan Song, Heng Tao Shen, Xing Xu",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "short": "AAAI 2026",
+      "year": "2026",
+      "keywords": "Multimodal Learning, Robust Multimodal Learning, Hyper-Opinion Vagueness",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3746027.3755139",
+      "code": "https://github.com/ConstantineWayne/HOVQ",
+      "cover": "images/hovq_thumb.png",
+      "preview": "images/hovq.png",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-A"
+    },
+    {
+      "id": "ggdm",
+      "title": "Geometric Gradient Divergence Modulation for Imbalanced Multimodal Learning",
+      "authors": "Disen Hu, Xun Jiang, Zhe Sun, Hao Yang, Chong Peng, Peng Yan, Heng Tao Shen, Xing Xu",
+      "venue": "ACM International Conference on Multimedia",
+      "short": "ACM MM 2025",
+      "year": "2025",
+      "keywords": "Multimodal Learning, Imbalanced Multimodal Learning, Hyperspace Polyhedron",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3746027.3755139",
+      "code": "https://github.com/ConstantineWayne/GGDM",
+      "cover": "images/ggdm_thumb.png",
+      "preview": "images/ggdm.png",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-A"
+    },
+    {
+      "id": "phgc",
+      "title": "Procedural Heterogeneous Graph Completion for Natural Language Task Verification in Egocentric Videos",
+      "authors": "Xun Jiang, Zhiyi Huang, Xing Xu, Jingkuan Song, Fumin Shen, Heng Tao Shen",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "short": "CVPR 2025",
+      "year": "2025",
+      "keywords": "Natural Language-based Egocentric Task Verification; Heterogeneous Graph Completion; Multimodal Learning; Procedural Task Understanding",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_PHGC_Procedural_Heterogeneous_Graph_Completion_for_Natural_Language_Task_Verification_CVPR_2025_paper.html",
+      "code": "https://github.com/XunCHN/PHGC",
+      "cover": "images/CSV-NL-Correct.gif",
+      "preview": "images/phgc_2.png",
+      "topics": [
+        "spatial",
+        "reasoning"
+      ],
+      "ccf": "CCF-A"
+    },
+    {
+      "id": "caem",
+      "title": "Counterfactually Augmented Event Matching for De-biased Temporal Sentence Grounding",
+      "authors": "Xun Jiang, Zhuoyuan Wei, Shenshen Li, Xing Xu, Jingkuan Song, Heng Tao Shen",
+      "venue": "ACM International Conference on Multimedia",
+      "short": "ACM MM 2024",
+      "year": "2024",
+      "keywords": "Video Content Understanding, De-biased Video Grounding; Counterfactual Reasoning; Multimodal Learning",
+      "url": "https://openreview.net/pdf?id=NVzON5t3iz",
+      "code": "https://github.com/CFM-MSG/CAEM_Code",
+      "cover": "images/caem_thumb.png",
+      "preview": "images/caem.jpg",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-A"
+    },
+    {
+      "id": "eau",
+      "title": "Embracing Unimodal Aleatoric Uncertainty for Robust Multimodal Fusion",
+      "authors": "Zixian Gao*, Xun Jiang*, Xing Xu, Fumin Shen, Yujie Li, Heng Tao Shen",
+      "venue": "IEEE/CVF Computer Vision and Pattern Recognition Conference",
+      "short": "CVPR 2024",
+      "year": "2024",
+      "keywords": "Multimodal Learning; Model Robustness; Uncertainty in Deep Learning",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Gao_Embracing_Unimodal_Aleatoric_Uncertainty_for_Robust_Multimodal_Fusion_CVPR_2024_paper.pdf",
+      "code": "https://github.com/CFM-MSG/Code_URMF",
+      "cover": "images/eau.png",
+      "preview": "images/eau.png",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-A"
+    },
+    {
+      "id": "jsg",
+      "title": "Joint Searching and Grounding: Multi-Granularity Video Content Retrieval",
+      "authors": "Zhiguo Chen*, Xun Jiang*, Xing Xu, Zuo Cao, Yijun Mo, Heng Tao Shen",
+      "venue": "ACM International Conference on Multimedia",
+      "short": "ACM MM 2023",
+      "year": "2023",
+      "keywords": "Multimedia Retrieval; Video Content Understanding; Multimodal Learning",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3581783.3612349",
+      "code": "https://github.com/CFM-MSG/Code_JSG",
+      "cover": "images/jsg.png",
+      "preview": "images/jsg.png",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-A"
+    },
+    {
+      "id": "cfmr",
+      "title": "Faster Video Moment Retrieval with Point-Level Supervision",
+      "authors": "Xun Jiang, Zailei Zhou, Xing Xu, Yang Yang, Guoqing Wang, Heng Tao Shen",
+      "venue": "ACM International Conference on Multimedia",
+      "short": "ACM MM 2023",
+      "year": "2023",
+      "keywords": "Video Content Retrieval; Point-level Supervision; Retrieval Efficiency",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3581783.3612394",
+      "code": "https://github.com/CFM-MSG/Code_CFMR",
+      "cover": "images/cfmr.png",
+      "preview": "images/cfmr.png",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-A"
+    },
+    {
+      "id": "dhhn",
+      "title": "DHHN: Dual Hierarchical Hybrid Network for Weakly-Supervised Audio-Visual Video Parsing",
+      "authors": "Xun Jiang, Xing Xu, Zhiguo Chen, Jingran Zhang, Jingkuan Song, Fumin Shen, Huimin Lu, Heng Tao Shen",
+      "venue": "ACM International Conference on Multimedia",
+      "short": "ACM MM 2022",
+      "year": "2022",
+      "keywords": "Video Content Understanding; Action Localization; Audio-Visual Learning",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3503161.3548309",
+      "code": "https://github.com/CFM-MSG/Code_DHHN",
+      "cover": "images/dhhn.png",
+      "preview": "images/dhhn.png",
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-A"
+    },
+    {
+      "id": "pel",
+      "title": "De-biased Natural Language Egocentric Task Verification via Prototypical Evidence Learning",
+      "authors": "Chong Liu, Xun Jiang, Fumin Shen#, Lei Zhu, Jingkuan Song, Heng Tao Shen, Xing Xu",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "short": "AAAI 2026",
+      "year": "2026",
+      "keywords": "",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37645",
+      "code": "",
+      "cover": "people/chong-liu/images/pub-pel-thumb.png",
+      "preview": "people/chong-liu/images/pub-pel-preview.png",
+      "personal": true,
+      "members": [
+        "chong-liu"
+      ],
+      "topics": [
+        "spatial"
+      ],
+      "ccf": "CCF-A"
     }
-  },
-  "resources": {
-    "groups": [
-      {
-        "key": "main",
-        "label": "Resources"
-      }
-    ],
-    "items": {
-      "main": [
-        {
-          "title": "MIPAL GitHub",
-          "desc": "Lab code repositories and released projects.",
-          "type": "Code",
-          "url": "https://github.com/SIG-MIPAL"
-        }
-      ]
-    }
-  },
-  "recruitment_intro": [],
-  "recruitment": {
-    "groups": [
-      {
-        "key": "main",
-        "label": "Open Positions"
-      }
-    ],
-    "items": {
-      "main": [
-        {
-          "title": "Practical Master‘s Student",
-          "type": "Enrollment in 2027.09",
-          "desc": "<strong>\"Talk is cheap, show me your code.\"</strong> Practical, application-oriented students may receive a much higher special scholarship and internship recommendation. Come and connect yourself to enterprises and get your offer early! ",
-          "link": ""
-        },
-        {
-          "title": "Academic Master‘s Student",
-          "type": "Enrollment in 2027.09",
-          "desc": "<strong>“SOTA is all you need.”</strong> You may study in a relatively free and open environment during your three-year journey--with higher demands on publications. You are a pre-PhD student, actually. ",
-          "link": ""
-        },
-        {
-          "title": "Doctoral Student",
-          "type": "Enrollment in 2027.03 or 2027.09",
-          "desc": "<strong>\"The last degree you can get.\"</strong> A way to an endless way with unknown risks and painful study, but also with charming scenery you may never have seen before. ",
-          "link": ""
-        },
-        {
-          "title": "Visiting Members",
-          "type": "Academic only",
-          "desc": "<strong>\"Let's be better together!\"</strong>--We are always open to any sincere, diligent, and optimistic friends. ",
-          "link": ""
-        }
-      ]
-    }
-  },
-  "achievements": {
-    "groups": [
-      {
-        "key": "applications",
-        "label": "Applications"
-      }
-    ],
-    "items": {
-      "applications": [
-        {
-          "image": "images/ach-quadrupedal-robot-2.gif",
-          "title": "Quadrupedal Robot",
-          "desc": "Based on the quadruped robot platform, we conducted research on navigation, multimodal spatial memory, and object localization algorithms and employed engineering implementation, with a primary objective of addressing practical application challenges across various scenarios such as inspection, delivery, and guided tours.",
-          "link": ""
-        },
-        {
-          "image": "images/ach-ai-xr-wearable-devices-2.gif",
-          "title": "AI/XR Wearable Devices",
-          "desc": "We have conducted research across egocentric vision, such as content analysis, interaction generation, and streaming memory for egocentric multimodal large models, while continuously exploring application scenarios for wearable smart devices--such as AI glasses and XR equipment, facilitating them with more active intelligence ability. ",
-          "link": ""
-        },
-        {
-          "image": "images/ach-physical-agent.gif",
-          "title": "Physical Agent",
-          "desc": "We are dedicated to developing integrated hardware-software physical agents that bring digital-space agents into the real world. By constructing an agent reasoning framework infused with spatial knowledge and integrating advanced embodied capability models, we are developing a universal \"embodied brain\" to empower a variety of robotic platforms.",
-          "link": ""
-        }
-      ]
-    }
-  },
-  "galleries": {
-    "groups": [],
-    "items": {}
-  },
-  "contact": {
-    "pi_name": "",
-    "pi_email": "xun_jiang@tongji.edu.cn",
-    "address": [
-      "Spatial Intelligence Group (SIG)",
-      "Tongji University",
-      "Shanghai, China"
-    ],
-    "email": "",
-    "map_src": "",
-    "links": []
-  }
+  ],
+  "patents": [],
+  "awards": [],
+  "resources": [],
+  "jobs": [],
+  "albums": [],
+  "pages": []
 }

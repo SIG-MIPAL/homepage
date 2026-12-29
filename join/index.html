@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>成员资料填写 · MIPAL</title>
+    <link rel="stylesheet" href="form.css" />
+    <script defer src="jszip.min.js"></script>
+    <script defer src="form.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>MIPAL　 /　 成员资料</header>
+      <h1>填写个人资料</h1>
+      <p>
+        请只填写可以公开的信息。填写过程保留在当前页面，导出后请将 ZIP
+        交给课题组负责人审核。个人主页由负责人决定是否创建。
+      </p>
+      <form>
+        <section>
+          <h2>基本资料</h2>
+          <label>中文姓名 *<input required name="name" /></label
+          ><label>英文姓名 *<input name="en" required placeholder="Xun Jiang" /></label
+          ><label
+            >成员类别<select name="group">
+              <option>硕士研究生</option>
+              <option>博士研究生</option>
+              <option>团队教师</option>
+              <option>访问成员</option>
+              <option>毕业成员</option>
+            </select></label
+          ><label>单位与年级<input name="role" /></label><label>公开邮箱<input type="email" name="email" /></label
+          ><label
+            >个人照片（JPG、PNG、WebP）<input id="picture" type="file" accept="image/jpeg,image/png,image/webp"
+          /></label>
+        </section>
+        <section>
+          <h2>研究与经历</h2>
+          <label>个人网站<input name="homepage" type="url" /></label
+          ><label>GitHub<input name="github" type="url" /></label
+          ><label>Google Scholar<input name="scholar" type="url" /></label
+          ><label>毕业去向<input name="destination" /></label>
+        </section>
+        <button>导出个人资料 ZIP　↓</button><output></output>
+      </form>
+    </main>
+  </body>
+</html>
