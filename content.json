@@ -9,13 +9,13 @@
     "hero": "images/embodied-campus.png",
     "accent": "#0064dc",
     "summary": "面向具身智能应用，研究如何让智能体融合视觉、声音与语言，在真实环境中理解空间、推理任务并采取行动。",
-    "about": "<p>多模态智能与具身应用课题组（MIPAL）隶属于同济大学<a href=\"https://sig.tongji.edu.cn/\">多模态空间智能实验室（SIG）</a>。我们研究人和智能体如何从第一视角理解环境，尤其关注视觉、声音与语言在空间感知和行动决策中的作用。</p><p>机器人怎样记住走过的路线？可穿戴设备如何判断使用者正在完成哪一步操作？围绕这些问题，我们研究空间记忆、目标定位和任务推理，并与<a href=\"https://www.kaolayouran.cn/\">考拉悠然科技有限公司</a>合作，在四足机器人和 AI／XR 设备上验证算法。</p>",
+    "about": "<p>多模态智能与具身应用课题组（MIPAL）隶属于同济大学<a href=\"https://sig.tongji.edu.cn/\">多模态空间智能实验室（SIG）</a>，致力于研究人和智能体如何从第一视角理解现实物理环境，促进视觉、声音、点云与语言等多模态信息在自主空间感知和行动决策中的作用。</p><p>多种传感器的数据如何更高效的发挥数据价值？当AI具有物理载体时如何精准理解人类的意图并提供服务？围绕这些问题，我们持续开展多模态学习、空间感知与理解、大模型推理增强等领域的研究工作，并与<a href=\"https://www.kaolayouran.cn/\">考拉悠然科技有限公司</a>开展深度合作，在工程实践中积累实战经验。</p>",
     "email": "xun_jiang@tongji.edu.cn",
     "location": "中国 · 上海　同济大学",
-    "github": "https://github.com/SIG-MIPAL",
+    "github": "",
     "partner": "考拉悠然科技有限公司",
     "partnerUrl": "https://www.kaolayouran.cn/",
-    "notice": "2027 年度推免及博士研究生已招满",
+    "notice": "2027年度推免生及博士研究生已招满~",
     "open": false,
     "footer": "同济大学 · 多模态空间智能实验室",
     "showPapers": false
@@ -105,9 +105,9 @@
   "demos": [
     {
       "id": "quadruped",
-      "title": "四足机器人",
+      "title": "机器人空间智能应用开发",
       "cover": "images/demo-1.jpg",
-      "body": "基于四足机器人平台，我们开展导航、多模态空间记忆与目标定位算法研究，并进行工程实现，重点解决巡检、配送和导览等场景中的实际应用问题。",
+      "body": "基于点足、轮足机器狗、及轮臂式机器人平台，我们开展导航、多模态空间记忆与目标定位算法研究，开展相应的工程实战工作，重点解决巡检、配送和导览等场景中的实际应用问题。",
       "url": "",
       "status": "研发中",
       "featured": true,
@@ -115,15 +115,24 @@
         "embodied",
         "spatial"
       ],
-      "scene": "巡检、配送与导览",
+      "scene": "巡检、配送、抓取与导览",
       "blocks": [],
-      "video": "images/demo-1.mp4"
+      "video": "images/demo-1.mp4",
+      "members": [
+        "xun-jiang",
+        "yufan-gu",
+        "ziheng-zhang",
+        "chong-liu",
+        "shuangle-li",
+        "pengqi-chen",
+        "jingran-zhang"
+      ]
     },
     {
       "id": "wearables",
-      "title": "AI／XR 可穿戴设备",
+      "title": "基于可穿戴设备的主动智能",
       "cover": "images/demo-2.jpg",
-      "body": "我们围绕第一视角视觉开展内容分析、交互生成及第一视角多模态大模型流式记忆等研究，持续探索 AI 眼镜、XR 设备等可穿戴智能设备的应用场景，赋予它们更主动的智能能力。",
+      "body": "我们围绕第一视角视觉开展内容分析、交互生成及第一视角多模态大模型流式记忆等研究，持续探索 AI 眼镜、XR设备等可穿戴智能设备的应用场景，赋予它们更主动的智能能力。",
       "url": "",
       "status": "研发中",
       "featured": true,
@@ -133,49 +142,67 @@
       ],
       "scene": "第一视角交互与场景理解",
       "blocks": [],
-      "video": "images/demo-2.mp4"
+      "video": "images/demo-2.mp4",
+      "members": [
+        "xun-jiang",
+        "jiankang-zhao",
+        "le-bo",
+        "shuangle-li",
+        "chong-liu"
+      ]
     },
     {
       "id": "agent",
-      "title": "具身智能体",
+      "title": "具身智能体实战应用",
       "cover": "images/demo-3.jpg",
-      "body": "我们致力于开发软硬件一体化的具身智能体，将数字空间中的智能体带入现实世界。通过构建融入空间知识的智能体推理框架，并结合先进的具身能力模型，我们正在开发通用的“具身大脑”，赋能多种机器人平台。",
+      "body": "我们致力于开发软硬件一体化的具身智能体平台，将数字空间中的智能体带入现实世界。通过构建融入空间知识的智能体推理框架，并结合先进的具身能力模型与数字空间多模态理解分析模型，赋能多种机器人平台。",
       "url": "",
       "status": "研发中",
       "featured": true,
       "topics": [
         "reasoning",
-        "embodied"
+        "embodied",
+        "spatial",
+        "multimodal"
       ],
       "scene": "多平台机器人任务推理",
       "blocks": [],
-      "video": "images/demo-3.mp4"
+      "video": "images/demo-3.mp4",
+      "members": [
+        "xun-jiang",
+        "jingran-zhang",
+        "shuangle-li",
+        "pengqi-chen",
+        "kaiyuan-deng",
+        "yufan-gu",
+        "ziheng-zhang"
+      ]
     }
   ],
   "topics": [
     {
       "id": "multimodal",
-      "title": "多模态学习",
-      "body": "融合视觉、声音、语言与传感器信号，研究不同模态的信息如何互补，以及数据质量变化时如何保持可靠感知。",
-      "paperLimit": 10
+      "title": "多模态学习/多媒体内容分析",
+      "body": "多模态学习与多媒体内容分析主要研究如何让计算机像人类一样，综合“看、听、读”来理解复杂信息。 它一方面在底层探索文本、图像、音频、视频等不同形态数据的特征对齐、深度融合与跨模态生成算法；另一方面将这些技术落地于海量多媒体素材，解决跨模态检索、视频摘要与问答、情感与舆情识别以及内容安全审核等实际任务，使机器能够从音画与文字的协同中提取高层语义并做出智能决策。",
+      "paperLimit": 8
     },
     {
       "id": "spatial",
-      "title": "第一视角／空间智能",
-      "body": "从佩戴者或机器人自身视角理解动作、物体与空间关系，研究连续场景中的记忆和任务验证。",
-      "paperLimit": 10
+      "title": "第一视角/空间感知理解",
+      "body": "第一视角感知理解重点研究如何让智能体从“自身视角”看懂手物交互与意图，并在三维物理空间中完成建构、推理与决策，相关技术可服务于 AI 智能眼镜的实时情境交互、具身机器人的技能学习与环境操作等应用场景。",
+      "paperLimit": 8
     },
     {
       "id": "reasoning",
-      "title": "VLM／LLM 推理",
-      "body": "结合视觉线索和语言指令，研究多模态大模型如何分析任务、推理步骤与识别错误。",
-      "paperLimit": 10
+      "title": "VLM/LLM推理增强",
+      "body": "VLM/LLM 推理增强研究如何通过思维链、强化学习与TTA等技术，赋予大模型多步逻辑拆解、自我反思与跨模态深度因果推演的“慢思考”能力。 该方向相关技术可服务于复杂内容理解、空间推理、人类意图深度解析、以及具身智能中的长程任务规划等应用场景。",
+      "paperLimit": 8
     },
     {
       "id": "embodied",
-      "title": "具身感知与导航",
-      "body": "将环境感知和空间记忆用于机器人定位、导航与操作，面向巡检、配送和导览等任务。",
-      "paperLimit": 10
+      "title": "具身导航/空间智能",
+      "body": "具身导航与空间智能研究如何让智能体在未知三维物理环境中自主感知、理解人类自然语言指令，并结合空间记忆与物理常识完成长程路径规划与自主探索，相关技术可服务于机器人定位、导航与操作，面向巡检、配送和导览等任务。",
+      "paperLimit": 8
     }
   ],
   "members": [
@@ -205,50 +232,51 @@
     {
       "id": "news-1",
       "date": "2026/12",
-      "title": "六篇关于多模态大模型推理、三维视觉和多模态学习的论文被 ICLR 2027 接收",
+      "title": "课题组在大模型推理增强、三维视觉和多模态学习等领域的多篇论文等方面的被 ICLR 2027 接收！",
       "category": "学术动态"
     },
     {
       "id": "news-2",
       "date": "2026/07",
-      "title": "第一视角错误检测与点云表示两项研究被 ACM MM 2026 接收",
+      "title": "课题组在第一视角视频分析和点云表征学习等领域的多篇论文被 ACM MM 2026 接收！",
       "category": "学术动态"
     },
     {
       "id": "news-3",
       "date": "2026/07",
-      "title": "第一视角在线动作分割研究被 TIP 接收",
+      "title": "课题组在第一视角在线动作分割研究成果被IEEE TIP 接收！",
       "category": "学术动态"
     },
     {
       "id": "news-4",
       "date": "2026/03",
-      "title": "五篇关于多模态学习、第一视角视觉和无人机定位的论文被 ICME 2026 接收",
+      "title": "课题组关于多模态学习、第一视角视觉和无人机定位的多篇论文被 ICME 2026 接收！",
       "category": "学术动态"
     },
     {
       "id": "news-5",
       "date": "2026/02",
-      "title": "多模态学习与多模态声场合成两项研究被 CVPR 和 CVPR Findings 2026 接收",
-      "category": "学术动态"
+      "title": "课题组在多模态学习与多模态声场合成的两项研究成果被 CVPR 和 CVPR Findings 2026 接收！",
+      "category": "学术动态",
+      "body": ""
     },
     {
       "id": "news-6",
       "date": "2026/01",
-      "title": "音频与声学信号处理研究被 ICASSP 2026 接收",
+      "title": "课题组在无人机声学信号处理领域的研究成果被 ICASSP 2026 接收",
       "category": "学术动态",
       "body": "<p>课题组在音频与声学信号处理方向的研究被 ICASSP 2026 接收。祝贺合作伙伴谭琪琛！</p>"
     },
     {
       "id": "news-7",
       "date": "2026/01",
-      "title": "可泛化的第一视角任务验证研究被 IEEE TPAMI 接收",
+      "title": "课题组在可泛化的第一视角任务验证方面的研究成果被 IEEE TPAMI 接收！",
       "category": "学术动态"
     },
     {
       "id": "news-8",
       "date": "2025/12",
-      "title": "第一视角动作分割研究被 IEEE TMM 接收",
+      "title": "课题组在第一视角动作分割方向的研究成果被 IEEE TMM 接收！",
       "category": "学术动态"
     }
   ],
@@ -333,25 +361,6 @@
       "jcrCategory": "Computer Science, Software Engineering"
     },
     {
-      "id": "sdn",
-      "title": "SDN: Semantic Decoupling Network for Temporal Language Grounding",
-      "authors": "Xun Jiang, Xing Xu, Jingran Zhang, Fumin Shen, Zuo Cao, Heng Tao Shen",
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
-      "short": "TNNLS 2022",
-      "year": "2022",
-      "keywords": "Video Content Understanding; Vision-Language; Multimodal Learning",
-      "url": "https://ieeexplore.ieee.org/abstract/document/9925990",
-      "code": "https://github.com/CFM-MSG/Code_SDN",
-      "cover": "images/sdn.png",
-      "preview": "images/sdn.png",
-      "topics": [
-        "multimodal"
-      ],
-      "ccf": "CCF-B",
-      "jcr": "JCR-1",
-      "jcrCategory": "Computer Science, Artificial Intelligence"
-    },
-    {
       "id": "cpsc",
       "title": "Multimodal Learning on Low-Quality Data with Conformal Predictive Self-Calibration",
       "authors": "Xun Jiang, Yufan Gu, Disen Hu, Yuqing Hou, Yazhou Yao, Fumin Shen, Heng Tao Shen, Xing Xu",
@@ -415,8 +424,7 @@
       "cover": "images/CSV-NL-Correct.gif",
       "preview": "images/phgc_2.png",
       "topics": [
-        "spatial",
-        "reasoning"
+        "spatial"
       ],
       "ccf": "CCF-A"
     },
@@ -472,40 +480,6 @@
       "ccf": "CCF-A"
     },
     {
-      "id": "cfmr",
-      "title": "Faster Video Moment Retrieval with Point-Level Supervision",
-      "authors": "Xun Jiang, Zailei Zhou, Xing Xu, Yang Yang, Guoqing Wang, Heng Tao Shen",
-      "venue": "ACM International Conference on Multimedia",
-      "short": "ACM MM 2023",
-      "year": "2023",
-      "keywords": "Video Content Retrieval; Point-level Supervision; Retrieval Efficiency",
-      "url": "https://dl.acm.org/doi/abs/10.1145/3581783.3612394",
-      "code": "https://github.com/CFM-MSG/Code_CFMR",
-      "cover": "images/cfmr.png",
-      "preview": "images/cfmr.png",
-      "topics": [
-        "multimodal"
-      ],
-      "ccf": "CCF-A"
-    },
-    {
-      "id": "dhhn",
-      "title": "DHHN: Dual Hierarchical Hybrid Network for Weakly-Supervised Audio-Visual Video Parsing",
-      "authors": "Xun Jiang, Xing Xu, Zhiguo Chen, Jingran Zhang, Jingkuan Song, Fumin Shen, Huimin Lu, Heng Tao Shen",
-      "venue": "ACM International Conference on Multimedia",
-      "short": "ACM MM 2022",
-      "year": "2022",
-      "keywords": "Video Content Understanding; Action Localization; Audio-Visual Learning",
-      "url": "https://dl.acm.org/doi/abs/10.1145/3503161.3548309",
-      "code": "https://github.com/CFM-MSG/Code_DHHN",
-      "cover": "images/dhhn.png",
-      "preview": "images/dhhn.png",
-      "topics": [
-        "multimodal"
-      ],
-      "ccf": "CCF-A"
-    },
-    {
       "id": "pel",
       "title": "De-biased Natural Language Egocentric Task Verification via Prototypical Evidence Learning",
       "authors": "Chong Liu, Xun Jiang, Fumin Shen#, Lei Zhu, Jingkuan Song, Heng Tao Shen, Xing Xu",
@@ -525,6 +499,128 @@
         "spatial"
       ],
       "ccf": "CCF-A"
+    },
+    {
+      "id": "cpq1",
+      "title": "Robust 4D Action Segmentation in Corrupted Point Cloud Videos",
+      "authors": "Pengqi Chen, Xun Jiang, Yuqing Hou, Fumin Shen, Xing Xu",
+      "venue": "IEEE International Conference on Multimedia& Expo",
+      "short": "ICME 2026",
+      "year": "2026",
+      "keywords": "",
+      "url": "",
+      "code": "https://github.com/car1ry/SPE",
+      "cover": "people/pengqi-chen/images/intro.png",
+      "preview": "people/pengqi-chen/images/intro.png",
+      "personal": true,
+      "members": [
+        "pengqi-chen"
+      ],
+      "topics": [
+        "multimodal"
+      ],
+      "ccf": "CCF-B",
+      "visible": true
+    },
+    {
+      "id": "mivla",
+      "title": "MiVLA: Towards Generalizable Vision-Language-Action Model with Human-Robot Mutual Imitation Pre-training",
+      "authors": "Zhenhan Yin, Xuanhan Wang, Jiahao Jiang, Kaiyuan Deng, Pengqi Chen, Shuangle Li, Chong Liu, Xing Xu, Jingkuan Song, Lianli Gao, Heng Tao Shen",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition, Findings",
+      "short": "CVPR 2026 Findings",
+      "year": "2026",
+      "keywords": "vision-language-action; mutual imitation; robot learning; cross-embodiment learning",
+      "url": "https://arxiv.org/abs/2512.15411",
+      "code": "",
+      "cover": "people/kaiyuan-deng/images/mivla-framework.png",
+      "preview": "people/kaiyuan-deng/images/mivla-framework.png",
+      "personal": true,
+      "members": [
+        "kaiyuan-deng",
+        "shuangle-li",
+        "pengqi-chen",
+        "chong-liu"
+      ],
+      "topics": [
+        "reasoning",
+        "embodied"
+      ]
+    },
+    {
+      "title": "Robust Spatio-Temporal Adaptation towards 4D Point Cloud Understanding",
+      "authors": "Pengqi Chen, Zeyang Liu, Xun Jiang, Liang Chen, Yi Bin, Zheng Wang, Xing Xu",
+      "venue": "ICLR",
+      "year": "2026",
+      "ccf": "CCF-A",
+      "id": "99d110f0-21d",
+      "keywords": "Multimodal Learning",
+      "cover": "media/134eec811416cf331313b279.png",
+      "topics": [
+        "spatial"
+      ],
+      "members": [
+        "xun-jiang",
+        "zeyang-liu",
+        "pengqi-chen"
+      ],
+      "short": "ICLR 2026"
+    },
+    {
+      "title": "Light Field Primitive for Novel View Synthesis",
+      "authors": "Liang Chen, Jiahui Ning, Xun Jiang, Xing Xu, Jimmy Ren, Fenglei Fan, Heng Tao Shen",
+      "venue": "ICLR",
+      "year": "2026",
+      "ccf": "CCF-A",
+      "id": "65cd89c5-369",
+      "cover": "media/510ffe93aa7faae418acbfa3.png",
+      "members": [
+        "xun-jiang"
+      ],
+      "topics": [
+        "embodied"
+      ],
+      "short": "ICLR 2026"
+    },
+    {
+      "title": "Probabilistic Geometry-based Manifold Calibration for Robust Point-Cloud Representation Learning",
+      "authors": "Xun Jiang, Disen Hu, Yuqing Hou, Zheng Wang, Jingkuan Song, Heng Tao Shen, Xing Xu",
+      "venue": "ACM MM",
+      "year": "2026",
+      "short": "ACM MM 2026",
+      "ccf": "CCF-A",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3767308.3835702",
+      "code": "https://github.com/ConstantineWayne/PGMC",
+      "keywords": "point-cloud representation",
+      "id": "7ef81ecc-de2",
+      "cover": "media/558754e4b0e9bf7d08038c3c.png",
+      "topics": [
+        "multimodal",
+        "spatial"
+      ],
+      "members": [
+        "xun-jiang",
+        "shuangle-li"
+      ]
+    },
+    {
+      "title": "Online error detection with procedural probabilistic graph in egocentric video stream",
+      "authors": "Xun Jiang, Shuangle Li, Shenshen Li, Yuqing Hou, Heng Tao Shen, Xing Xu",
+      "venue": "ACM MM",
+      "year": "2026",
+      "short": "ACM MM 2026",
+      "ccf": "CCF-A",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3767308.3835701",
+      "code": "https://github.com/SIG-MIPAL/PPGED",
+      "keywords": "egocentric vision",
+      "id": "a503c06c-b1e",
+      "cover": "media/851f1acafef9ad5b7c29e770.png",
+      "members": [
+        "xun-jiang",
+        "shuangle-li"
+      ],
+      "topics": [
+        "spatial"
+      ]
     }
   ],
   "patents": [],
